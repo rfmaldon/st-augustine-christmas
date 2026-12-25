@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>St. Augustine Christmas getaway</title>
-<meta name="claude:search" content="A two-day family travel itinerary for St. Augustine, Florida on December 25 and 26, 2026. It lists timed stops, places to eat, prices, phone numbers to tap and map links, under an illustrated night skyline strung with white lights. Also a trip plan, Christmas schedule and call sheet.">
+<meta name="claude:search" content="A two-day family travel itinerary for St. Augustine, Florida on December 25 and 26, 2026. It lists timed stops, places to eat, prices, phone numbers to tap and map links, under an animated night skyline with twinkling white lights, swaying palms and a passing boat. Also a trip plan, Christmas schedule and call sheet.">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Figtree:wght@400;600;700&display=swap">
@@ -20,8 +20,19 @@ p{margin:0;max-width:66ch}a{color:inherit}a:focus-visible{outline:3px solid var(
 </style></head><body>
 <style>
 header{background:linear-gradient(#2a1238,#6b2a63)}header .t{padding:32px max(5vw,16px) 0}
-header p{margin-top:10px;font-size:18px}header svg{display:block;width:100%;height:clamp(230px,40vw,400px)}
-.l{fill:none;stroke:#fff0c2;stroke-width:4.5;stroke-linecap:round;stroke-dasharray:0 11}
+header p{margin-top:10px;font-size:18px}header svg{display:block;width:100%;height:clamp(230px,40vw,620px)}
+.l{fill:none;stroke:#fff0c2;stroke-width:4.5;stroke-linecap:round;stroke-dasharray:0 22;animation:on .9s both,tw 3.2s 2.8s ease-in-out infinite}
+.m{stroke-dashoffset:11;animation-delay:.25s,4.4s}
+.d1{animation-delay:.9s,3.3s}.d1.m{animation-delay:1.1s,4.9s}.d2{animation-delay:1.6s,3s}.d2.m{animation-delay:1.8s,4.6s}
+.fr{transform-origin:158px 186px;animation:sway 5s ease-in-out infinite alternate}
+.wt path{animation:sh 4s ease-in-out infinite alternate}.wt path+path{animation-duration:5.5s;animation-direction:alternate-reverse}
+.bt{animation:sail 44s linear -14s infinite}.bob{animation:bob 2.6s ease-in-out infinite alternate}
+@keyframes on{0%{opacity:0}30%{opacity:1}45%{opacity:.15}100%{opacity:1}}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
+@keyframes sh{from{transform:translateX(-16px);opacity:.3}to{transform:translateX(16px);opacity:.8}}
+@keyframes sail{from{transform:translateX(-720px)}to{transform:translateX(560px)}}
+@keyframes bob{from{transform:translateY(-2px)}to{transform:translateY(3px)}}
 </style>
 <header><div class="t"><div class="in"><h1>St. Augustine Christmas getaway</h1>
 <p>Friday, December 25 and Saturday, December 26, 2026. Lights tonight, fort and gators tomorrow.</p></div></div>
@@ -29,15 +40,16 @@ header p{margin-top:10px;font-size:18px}header svg{display:block;width:100%;heig
 <circle cx="800" cy="70" r="34" fill="#ffe4d6"/><circle cx="786" cy="62" r="30" fill="#4b1f51"/>
 <path d="M0 270q90-50 190-20t200-20 220 10 190-10 200 20v110H0z" fill="#55225a"/>
 <path d="M250 210h500v130H250z" fill="#e9b9a2"/><path d="M250 210h500v22H250z" fill="#c98f80"/><path d="M232 210l34-38h468l34 38z" fill="#d9482f"/>
-<g id="tw"><path d="M330 110h70v230h-70z" fill="#f4cbb4"/><path d="M376 110h24v230h-24z" fill="#cf9484"/><path d="M322 112q4-46 43-62 39 16 43 62z" fill="#d9482f"/><path d="M372 53q32 18 36 59h-24q0-36-12-59z" fill="#a83222"/><path d="M365 50V22" stroke="#fff0c2" stroke-width="4"/><path d="M350 170v-22q15-20 30 0v22z" fill="#ffd98a"/><path class="l" d="M330 338V112q0-44 35-62 35 18 35 62v226"/></g>
+<g id="tw"><path d="M330 110h70v230h-70z" fill="#f4cbb4"/><path d="M376 110h24v230h-24z" fill="#cf9484"/><path d="M322 112q4-46 43-62 39 16 43 62z" fill="#d9482f"/><path d="M372 53q32 18 36 59h-24q0-36-12-59z" fill="#a83222"/><path d="M365 50V22" stroke="#fff0c2" stroke-width="4"/><path d="M350 170v-22q15-20 30 0v22z" fill="#ffd98a"/><path class="l" d="M330 338V112q0-44 35-62 35 18 35 62v226"/><path class="l m" d="M330 338V112q0-44 35-62 35 18 35 62v226"/></g>
 <use href="#tw" x="270"/>
 <path d="M455 340v-66q45-56 90 0v66z" fill="#7a2f4d"/><path d="M468 340v-60q32-40 64 0v60z" fill="#ffd98a"/>
 <g fill="#ffd98a"><path d="M276 300v-34q12-16 24 0v34zM416 300v-34q12-16 24 0v34zM560 300v-34q12-16 24 0v34zM700 300v-34q12-16 24 0v34z"/></g>
-<path class="l" d="M236 208h528M268 172h50M412 172h178M682 172h50M455 336v-62q45-56 90 0v62"/>
-<path d="M770 340v-34q115-52 230-52v24q-30 2-40 62h-30q-6-46-40-40-26 6-30 40h-26q-4-30-26-26-18 6-20 26z" fill="#c98f80"/><path class="l" d="M772 302q113-48 228-50"/>
-<g id="pm"><path d="M150 342q14-90 2-160h14q12 74 2 160z" fill="#3a1840"/><path d="M158 186q-52-46-92-4 48-12 92 4-66-10-76 44 36-38 76-44-22 20-14 58 22-30 14-58 40 20 38 58 20-40-38-58 60-12 88 26-14-58-88-26 40-46 80-22-38-38-80 22-6-48-40-54 26 26 40 54z" fill="#6f8f4e"/><path class="l" d="M158 338q12-84 2-146"/></g>
+<path class="l d1" d="M236 208h528M268 172h50M412 172h178M682 172h50M455 336v-62q45-56 90 0v62"/><path class="l m d1" d="M236 208h528M268 172h50M412 172h178M682 172h50M455 336v-62q45-56 90 0v62"/>
+<path d="M770 340v-34q115-52 230-52v24q-30 2-40 62h-30q-6-46-40-40-26 6-30 40h-26q-4-30-26-26-18 6-20 26z" fill="#c98f80"/><path class="l d2" d="M772 302q113-48 228-50"/><path class="l m d2" d="M772 302q113-48 228-50"/>
+<g id="pm"><path d="M150 342q14-90 2-160h14q12 74 2 160z" fill="#3a1840"/><path d="M158 186q-52-46-92-4 48-12 92 4-66-10-76 44 36-38 76-44-22 20-14 58 22-30 14-58 40 20 38 58 20-40-38-58 60-12 88 26-14-58-88-26 40-46 80-22-38-38-80 22-6-48-40-54 26 26 40 54z" fill="#6f8f4e" class="fr"/><path class="l" d="M158 338q12-84 2-146"/><path class="l m" d="M158 338q12-84 2-146"/></g>
 <use href="#pm" x="-100" y="24"/><use href="#pm" x="650" y="14"/>
-<path d="M0 338h1000v62H0z" fill="#381646"/><path d="M340 352h70M610 352h70M460 366h90M800 356h120M60 370h90M250 382h110M640 384h140" stroke="#fff0c2" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+<path d="M0 338h1000v62H0z" fill="#381646"/><g class="wt" stroke="#fff0c2" stroke-width="4" stroke-linecap="round" opacity=".75"><path d="M340 352h70M610 352h70"/><path d="M460 366h90M800 356h120"/><path d="M60 370h90M250 382h110"/><path d="M640 384h140"/></g>
+<g class="bt"><g class="bob"><path d="M548 352h112l-16 22h-80z" fill="#ffe4d6"/><path d="M552 358h103l-12 16h-78z" fill="#d9482f"/><path d="M604 352v-74" stroke="#ffe4d6" stroke-width="4"/><path d="M598 284v62h-42z" fill="#fff"/><path d="M610 290v56h38z" fill="#f4cbb4"/><path class="l" d="M552 350L604 276l50 74"/><path class="l m" d="M552 350L604 276l50 74"/></g></g>
 </svg></header>
 
 <style>
